@@ -1,0 +1,25 @@
+# Ignora tot ce se afla in radacina proiectului (SDK NXP, Debug, setari MCUXpresso/Eclipse)
+/*
+
+# Pastreaza doar codul sursa, headerele si fisierele de baza ale repo-ului
+!/.gitignore
+!/README.md
+!/source/
+!/include/
+
+!/board/
+
+# Ignora eventuale fisiere temporare, binare sau de sistem aparute in folderele pastrate
+*.o
+*.d
+*.su
+*.cyclo
+*.map
+*.elf
+*.bin
+*.hex
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
