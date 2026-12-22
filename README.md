@@ -4,9 +4,9 @@ Embedded C firmware for an NXP microcontroller-based line-following robot capabl
 
 ## Demo
 
-[![NXP Maze-Solving Line Follower Demo](https://img.youtube.com/vi/sj20o8PKPYY/hqdefault.jpg)](https://youtu.be/sj20o8PKPYY)
+[![Demo NXP Maze Solver](https://img.youtube.com/vi/zGMEerpDl4A/hqdefault.jpg)](https://youtu.be/zGMEerpDl4A)
 
-Watch the full run on YouTube: [https://youtu.be/sj20o8PKPYY](https://youtu.be/sj20o8PKPYY)
+**Demo video:** [Watch on YouTube](https://youtu.be/zGMEerpDl4A)
 
 ## Overview
 
